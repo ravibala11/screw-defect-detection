@@ -1,0 +1,20 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.log
+*.cache
+
+runs/
+images/
+labels/
+videos/
+background/
+screw defective/
+screw images/
+weight/
+weights/
+
+yolo11n.pt
+yolo26n.pt
